@@ -1,0 +1,12 @@
+base_seed: 20260625
+alpha: 0.05
+reference_size: 50000
+n_gold: 60
+n_unlabeled: 600
+m_grid: [1, 20]
+proxy_scenarios: [P1, P2, P3, P4]
+shift_a: 0.06
+mse_match_tolerance: 0.01
+decomposition_tolerance: 0.005
+fast_repetitions: 20
+full_repetitions: 2000

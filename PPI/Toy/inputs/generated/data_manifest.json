@@ -1,0 +1,19 @@
+{
+  "reference_path": "toy_reference.parquet",
+  "manifest_path": "data_manifest.json",
+  "reference_identity": {
+    "schema_version": "toy_reference_v1",
+    "base_seed": 20260625,
+    "reference_size": 50000,
+    "dgp": "x1~U(-1,1); x2~Bernoulli(0.5); z=0.25+0.50*expit(0.9*x1-0.6*x2+0.4*sin(2*x1))",
+    "columns": [
+      "object_id",
+      "x1",
+      "x2",
+      "z"
+    ]
+  },
+  "rows": 50000,
+  "truth": 0.4684069014044382,
+  "a3": 0.06
+}

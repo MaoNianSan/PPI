@@ -1,0 +1,10 @@
+# Root-level interface only. Experiment-specific data/output policy lives in each subfolder .gitignore.
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
