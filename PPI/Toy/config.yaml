@@ -1,3 +1,4 @@
+# === Scientific Parameters ===
 base_seed: 20260625
 alpha: 0.05
 reference_size: 50000
@@ -8,5 +9,15 @@ proxy_scenarios: [P1, P2, P3, P4]
 shift_a: 0.06
 mse_match_tolerance: 0.01
 decomposition_tolerance: 0.005
-fast_repetitions: 20
+fast_repetitions: 100
 full_repetitions: 2000
+fast_is_exploratory: true
+primary_scenarios: [P2, P3]
+representative_repetition: 0
+randomness_contract_version: paired_paths_v3
+
+# === Execution Parameters (not in scientific hash) ===
+execution:
+  default_n_jobs: 1
+  max_jobs_policy: clamp_to_repetitions
+  worker_start_method: spawn

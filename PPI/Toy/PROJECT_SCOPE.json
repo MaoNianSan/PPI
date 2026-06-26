@@ -1,0 +1,7 @@
+{
+  "project": "PPI Toyv4_clean",
+  "scope": "finite-reference-population mechanism diagnostic for Gold-only, Classic PPI, and PPI++",
+  "active_experiment": "Toy",
+  "paper_role": "Toy appendix mechanism diagnostic after a verified full run",
+  "engineering_rule": "four root modules; no editable install; no legacy output fallback"
+}

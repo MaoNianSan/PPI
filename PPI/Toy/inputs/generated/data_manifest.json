@@ -1,19 +1,22 @@
 {
-  "reference_path": "toy_reference.parquet",
-  "manifest_path": "data_manifest.json",
+  "a3": 0.06,
+  "p4_definition": "fixed weak proxy centred at immutable reference_mean_z",
   "reference_identity": {
-    "schema_version": "toy_reference_v1",
     "base_seed": 20260625,
-    "reference_size": 50000,
-    "dgp": "x1~U(-1,1); x2~Bernoulli(0.5); z=0.25+0.50*expit(0.9*x1-0.6*x2+0.4*sin(2*x1))",
     "columns": [
       "object_id",
       "x1",
       "x2",
       "z"
-    ]
+    ],
+    "dgp": "x1~U(-1,1);x2~Bernoulli(0.5);z=0.25+0.50*expit(0.9*x1-0.6*x2+0.4*sin(2*x1))",
+    "reference_size": 50000,
+    "schema_version": "toyv4_reference_v1"
   },
+  "reference_mean_z": 0.4684069014044382,
+  "reference_path": "D:\\research\\time series PPI\\code\\explore\\PPI\\Toyv4_clean\\inputs\\generated\\toy_reference.parquet",
+  "reference_sha256": "c63d78fb88aabfd6913cc281af35f09a55d56f76ab603121a6cc2fad35ea6bfa",
   "rows": 50000,
   "truth": 0.4684069014044382,
-  "a3": 0.06
+  "written_utc": "2026-06-26T09:58:02.746885+00:00"
 }
